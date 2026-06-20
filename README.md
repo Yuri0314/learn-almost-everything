@@ -36,6 +36,7 @@ learn-almost-everything/
 │   ├── novice-scaffolding.md     # 新手：范例淡出 / 极端 L0 / 生活锚点 / 动机
 │   ├── assessment.md             # 考核 / SRS 复习 / 迁移题 / 毕业报告
 │   └── orchestration-rules.md    # 10 条"情况→工具"编排规则 + 反馈环
+├── examples.md                   # 一个带标注的完整循环范例（校准"手感"）
 └── evals.md                      # 回归测试集（forward-test 剧本，非运行时加载）
 ```
 

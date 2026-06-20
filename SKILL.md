@@ -60,3 +60,4 @@ Offer a **final summary**: outline + Mermaid mind-map + one line per high-level 
 - `references/assessment.md` — question design (default "反直觉点 + 你还说不清的"), transfer items, SRS review timing, graduation report.
 - `references/orchestration-rules.md` — the 10 "situation → tool" rules + the feedback loop (single owner).
 - `templates/state.md` — the `.learn/<topic>.md` template.
+- `examples.md` — one annotated worked example of a full loop; read once to calibrate the "texture" of the moves.
