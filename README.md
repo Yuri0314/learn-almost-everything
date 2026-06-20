@@ -6,7 +6,7 @@
 
 > **输入（克制） → 输出 → 反馈 → 沉淀**
 
-以"输出倒逼输入"为主轴：AI 通过**让你产出**来驱动学习，再给出带证据的反馈——而不是单向灌输。融合了苏格拉底提问、费曼学习法、以及 MIT/NotebookLM 那套"先抓骨架、问对问题"的方法论。
+以"输出倒逼输入"为主轴：AI 通过**让你产出**来驱动学习，再给出带证据的反馈——而不是单向灌输。融合了苏格拉底提问、费曼学习法，以及"先抓骨架、再问对问题"的学习方法论。
 
 ## 它解决什么
 
@@ -39,33 +39,24 @@ learn-almost-everything/
 └── evals.md                      # 回归测试集（forward-test 剧本，非运行时加载）
 ```
 
-## 安装（跨工具）
+## 安装
 
-本 skill 遵循 [Agent Skills](https://agentskills.io) 开放标准，内容零工具绑定，可用于多种 AI Agent 工具。把 skill 目录放进对应工具的 skills 目录即可（各家不同）：
+本 skill 遵循 [Agent Skills](https://agentskills.io) 开放标准，内容不绑定任何特定工具。安装方式：把整个 `learn-almost-everything/` 目录放进你所用 AI 工具的「skills 目录」即可（不同工具的目录位置不同，参见各自文档）。安装后，当你表达**系统性学习意图**时它会自动生效。
 
-| 工具 | skills 目录 |
-|---|---|
-| Cursor | `~/.cursor/skills/` |
-| Claude Code | `~/.claude/skills/` |
-| Codex | `~/.codex/skills/` |
-| 跨 runtime 别名（Codex/Copilot/Gemini） | `~/.agents/skills/` |
-| Qoder IDE / CLI | `~/.qoder/skills/`（或 `qodercli skill link <path>`） |
-| QoderWork（桌面办公智能体） | `~/.qoderwork/skills/` |
-
-> 提示：`~/.qoderwork/skills/` 与 Qoder IDE 的 `~/.qoder/skills/` 是**不同产品**的目录。
-> 学**代码仓库**这类场景，建议在 Cursor / Qoder IDE / Claude Code / Codex 等编码工具里用，效果最佳。
-
-克隆后软链到各工具（单一副本、改一处各处生效）：
+克隆后建议用软链接，保持单一副本、改一处各处生效：
 
 ```bash
 git clone git@github.com:Yuri0314/learn-almost-everything.git
-ln -sfn "$(pwd)/learn-almost-everything" ~/.cursor/skills/learn-almost-everything
-# 其余工具目录同理
+# 然后把它软链到你工具的 skills 目录：
+ln -sfn "$(pwd)/learn-almost-everything" <你的-skills-目录>/learn-almost-everything
 ```
+
+> 提示：学**代码仓库**这类场景，在带有读取源码/符号能力的编码类 AI 工具里效果最佳；
+> 学概念、文档库、研究类主题则不挑工具。
 
 ## 怎么用
 
-在支持的工具里，当你表达**系统性学习意图**时它会自动激活，例如：
+当你表达**系统性学习意图**时它会自动激活，例如：
 
 - "帮我系统学懂这个仓库的 auth 模块是怎么工作的"
 - "带我吃透 React 的渲染原理"
